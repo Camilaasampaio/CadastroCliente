@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Inter', sans-serif;
+}
+/*alterando o body*/
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #f4f6f8;
+}
+/*alterando o main conteúdo principal*/
+main{
+    width: 100%;
+    max-width: 400px; 
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/*estilizando form, botão e input*/
+form{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+main h2{
+    text-align: center;
+    padding: 15px;
+}
+
+/*estilizando input*/
+input{
+    flex: 1;
+    box-sizing: border-box;
+    height: 40px;
+    padding:10px 12px; 
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    transition: 0.2s;
+    outline: none;
+    font-size: 15px;
+}
+input:focus{
+    border-color: #10b981;
+    box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+/*mudando estilo label*/
+label{
+    display: inline-block;
+    width: 110px;
+    font-size: 15px;
+    margin-bottom: 5px;
+    color:#374151 ;
+    margin-right: 10px;
+}
+
+
+/*mudando estilo botão pegando o id*/
+#add{
+    padding: 0px 15px;
+    width: auto;
+    height: 35px;
+    margin-top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    border: none;
+    height: 35px;
+    color:#fff;
+    background-color: #10b981;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap; /* Impede o texto do botão de quebrar linha */
+}
+#add:hover{
+    background-color: #059669;
+}
+
+/* extilizando botão remover usado no innerHTML*/
+.botaoRemover{
+    padding: 5px 12px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    border: none;
+    height: 30px;
+    color:#fff;
+    background-color: #f87171;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.botaoRemover:hover {
+    background-color: #dc2626;    /* Vermelho mais escuro no hover */
+}
+
+/* esilizando lista */
+li {
+    display: flex;
+    justify-content: space-between; /* Empurra o texto para a esquerda e o botão para a direita */
+    align-items: center;          
+    background-color: #fff;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    list-style: none;             /* Remove a bolinha da lista */
+    width: 100%;                  
+    height: auto;
+    transition: transform 0.15s ease, box-shadow 0.15s ease
+}
+li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+
